@@ -1,0 +1,160 @@
+# =========================================================================
+# Group 6L1 - Printed Organic Transistor Sensors (Solid-State Hydrogel EGT)
+# Simulator: Silvaco Victory Device (matches lab DeckBuild setup)
+# Sweeps Gate Voltage V_GS (-0.5 V to +0.5 V) at V_DS = -0.5 V
+# Across 10 mM, 50 mM, and 100 mM NaCl sweat electrolyte regimes
+# =========================================================================
+
+# -------------------------------------------------------------------------
+# PART A: 10 mM NaCl (Low Sweat Salt -> Lower EDL Permittivity eps_eff=35)
+# -------------------------------------------------------------------------
+go victorydevice
+mesh space.mult=1.0
+
+x.mesh loc=0.0  spac=0.5
+x.mesh loc=2.0  spac=0.1
+x.mesh loc=5.0  spac=0.25
+x.mesh loc=8.0  spac=0.1
+x.mesh loc=10.0 spac=0.5
+
+y.mesh loc=0.00 spac=0.01
+y.mesh loc=0.05 spac=0.002
+y.mesh loc=0.07 spac=0.005
+y.mesh loc=0.15 spac=0.01
+y.mesh loc=0.35 spac=0.05
+
+# Region 1: Glass Substrate | Region 2: Organic/Carbon Channel | Region 3: Hydrogel Gate (EDL)
+region num=1 y.min=0.15 y.max=0.35 material=SiO2
+region num=2 y.min=0.05 y.max=0.15 material=Silicon
+region num=3 y.min=0.00 y.max=0.05 material=SiO2
+
+electrode name=gate   x.min=1.5 x.max=8.5 y.min=0.00 y.max=0.00
+electrode name=source x.min=0.0 x.max=2.0 y.min=0.05 y.max=0.08
+electrode name=drain  x.min=8.0 x.max=10.0 y.min=0.05 y.max=0.08
+
+# P-type channel tuned to organic/carbon transport parameters
+doping uniform p.type conc=2e17 region=2
+material region=2 eg300=2.1 affinity=2.9 permitt=3.5 nc300=1e20 nv300=1e20
+mobility region=2 mup0=0.5 mun0=0.01
+
+# 10 mM NaCl effective EDL dielectric constant
+material region=3 permitt=35.0
+
+contact name=gate   workf=4.5
+contact name=source workf=5.0
+contact name=drain  workf=5.0
+
+models srh print
+method newton trap maxtrap=12
+
+save outf=EGT_10mM_Structure.str
+
+solve init
+solve vdrain=-0.1
+solve vdrain=-0.25
+solve vdrain=-0.5
+solve vgate=-0.5
+
+log outf=EGT_10mM_Transfer.log
+solve vgate=-0.5 vstep=0.05 vfinal=0.5 name=gate
+log off
+
+# -------------------------------------------------------------------------
+# PART B: 50 mM NaCl (Normal Sweat -> Medium EDL Permittivity eps_eff=80)
+# -------------------------------------------------------------------------
+go victorydevice
+mesh space.mult=1.0
+
+x.mesh loc=0.0  spac=0.5
+x.mesh loc=2.0  spac=0.1
+x.mesh loc=5.0  spac=0.25
+x.mesh loc=8.0  spac=0.1
+x.mesh loc=10.0 spac=0.5
+
+y.mesh loc=0.00 spac=0.01
+y.mesh loc=0.05 spac=0.002
+y.mesh loc=0.07 spac=0.005
+y.mesh loc=0.15 spac=0.01
+y.mesh loc=0.35 spac=0.05
+
+region num=1 y.min=0.15 y.max=0.35 material=SiO2
+region num=2 y.min=0.05 y.max=0.15 material=Silicon
+region num=3 y.min=0.00 y.max=0.05 material=SiO2
+
+electrode name=gate   x.min=1.5 x.max=8.5 y.min=0.00 y.max=0.00
+electrode name=source x.min=0.0 x.max=2.0 y.min=0.05 y.max=0.08
+electrode name=drain  x.min=8.0 x.max=10.0 y.min=0.05 y.max=0.08
+
+doping uniform p.type conc=2e17 region=2
+material region=2 eg300=2.1 affinity=2.9 permitt=3.5 nc300=1e20 nv300=1e20
+mobility region=2 mup0=0.5 mun0=0.01
+material region=3 permitt=80.0
+
+contact name=gate   workf=4.5
+contact name=source workf=5.0
+contact name=drain  workf=5.0
+
+models srh print
+method newton trap maxtrap=12
+
+solve init
+solve vdrain=-0.1
+solve vdrain=-0.25
+solve vdrain=-0.5
+solve vgate=-0.5
+
+log outf=EGT_50mM_Transfer.log
+solve vgate=-0.5 vstep=0.05 vfinal=0.5 name=gate
+log off
+
+save outf=EGT_50mM_Depleted_Plus0p5V.str
+
+# -------------------------------------------------------------------------
+# PART C: 100 mM NaCl (High Sweat Salt -> High EDL Permittivity eps_eff=140)
+# -------------------------------------------------------------------------
+go victorydevice
+mesh space.mult=1.0
+
+x.mesh loc=0.0  spac=0.5
+x.mesh loc=2.0  spac=0.1
+x.mesh loc=5.0  spac=0.25
+x.mesh loc=8.0  spac=0.1
+x.mesh loc=10.0 spac=0.5
+
+y.mesh loc=0.00 spac=0.01
+y.mesh loc=0.05 spac=0.002
+y.mesh loc=0.07 spac=0.005
+y.mesh loc=0.15 spac=0.01
+y.mesh loc=0.35 spac=0.05
+
+region num=1 y.min=0.15 y.max=0.35 material=SiO2
+region num=2 y.min=0.05 y.max=0.15 material=Silicon
+region num=3 y.min=0.00 y.max=0.05 material=SiO2
+
+electrode name=gate   x.min=1.5 x.max=8.5 y.min=0.00 y.max=0.00
+electrode name=source x.min=0.0 x.max=2.0 y.min=0.05 y.max=0.08
+electrode name=drain  x.min=8.0 x.max=10.0 y.min=0.05 y.max=0.08
+
+doping uniform p.type conc=2e17 region=2
+material region=2 eg300=2.1 affinity=2.9 permitt=3.5 nc300=1e20 nv300=1e20
+mobility region=2 mup0=0.5 mun0=0.01
+material region=3 permitt=140.0
+
+contact name=gate   workf=4.5
+contact name=source workf=5.0
+contact name=drain  workf=5.0
+
+models srh print
+method newton trap maxtrap=12
+
+solve init
+solve vdrain=-0.1
+solve vdrain=-0.25
+solve vdrain=-0.5
+solve vgate=-0.5
+
+log outf=EGT_100mM_Transfer.log
+solve vgate=-0.5 vstep=0.05 vfinal=0.5 name=gate
+log off
+
+quit

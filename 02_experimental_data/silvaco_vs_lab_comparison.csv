@@ -1,0 +1,4 @@
+NaCl_Conc_mM,TCAD_eps_eff,TCAD_C_g_uF_cm2,TCAD_Id_neg0p5V_nA_um,TCAD_Id_pos0p5V_nA_um,TCAD_Delta_Id_nA_um,TCAD_ON_OFF_Ratio,TCAD_Peak_gm_nS_um,TCAD_Peak_gm_Norm,Lab_Run2_Current_mA,Lab_Run2_Current_Norm,Lab_Run2_Series_G_mS,Lab_Run2_Series_G_Norm,Lab_Run2_Direct_G_mS,Lab_Run2_Direct_G_Norm
+10,35,0.62,12.94,7.98,4.96,1.62,10.33,1.0,0.405,1.0,0.225,1.0,0.067,1.0
+50,80,1.417,13.04,7.63,5.42,1.71,14.46,1.4,0.545,1.35,0.341,1.52,0.1,1.5
+100,140,2.479,13.23,7.5,5.73,1.76,18.08,1.75,0.727,1.8,0.519,2.31,0.2,3.0

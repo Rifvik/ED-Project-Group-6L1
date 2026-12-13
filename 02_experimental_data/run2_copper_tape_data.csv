@@ -1,0 +1,4 @@
+NaCl_Conc_mM,Length_L_cm,Width_w_cm,Thickness_t_cm,Area_A_cm2,Aspect_A_over_L_cm,V_R_V,Current_I_mA,V_gel_V,R_gel_series_kOhm,Sigma_app_series_S_per_m,Sigma_series_err_S_per_m,R_gel_direct_DMM_kOhm,Sigma_app_direct_S_per_m,Sigma_direct_err_S_per_m
+10,2.5,1.4,0.3,0.42,0.168,0.089,0.405,1.8,4.45,0.134,0.023,15.0,0.04,0.007
+50,1.7,2.0,0.3,0.6,0.353,0.12,0.545,1.6,2.93,0.097,0.017,10.0,0.028,0.005
+100,2.3,2.0,0.2,0.4,0.174,0.16,0.727,1.4,1.93,0.299,0.075,5.0,0.115,0.029

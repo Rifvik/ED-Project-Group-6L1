@@ -1,0 +1,180 @@
+[
+  {
+    "doi": "10.1038/natrevmats.2017.86",
+    "url": "https://doi.org/10.1038/natrevmats.2017.86",
+    "authors": [
+      "Rivnay, J.",
+      "Inal, S.",
+      "Salleo, A.",
+      "Owens, R. M.",
+      "Berggren, M.",
+      "Malliaras, G. G."
+    ],
+    "title": "Organic electrochemical transistors",
+    "journal": "Nat Rev Mater",
+    "volume": "3",
+    "page": "17086",
+    "year": 2018
+  },
+  {
+    "doi": "10.1002/adma.201202790",
+    "url": "https://doi.org/10.1002/adma.201202790",
+    "authors": [
+      "Kim, S. H.",
+      "Hong, K.",
+      "Xie, W.",
+      "Lee, K. H.",
+      "Zhang, S.",
+      "Lodge, T. P.",
+      "Frisbie, C. D."
+    ],
+    "title": "Electrolyte‐Gated Transistors for Organic and Printed Electronics",
+    "journal": "Advanced Materials",
+    "volume": "25",
+    "page": "1822-1846",
+    "year": 2013
+  },
+  {
+    "doi": "10.1038/nature16521",
+    "url": "https://doi.org/10.1038/nature16521",
+    "authors": [
+      "Gao, W.",
+      "Emaminejad, S.",
+      "Nyein, H. Y. Y.",
+      "Challa, S.",
+      "Chen, K.",
+      "Peck, A.",
+      "Fahad, H. M.",
+      "Ota, H.",
+      "Shiraki, H.",
+      "Kiriya, D.",
+      "Lien, D. H.",
+      "Brooks, G. A.",
+      "Davis, R. W.",
+      "Javey, A."
+    ],
+    "title": "Fully integrated wearable sensor arrays for multiplexed in situ perspiration analysis",
+    "journal": "Nature",
+    "volume": "529",
+    "page": "509-514",
+    "year": 2016
+  },
+  {
+    "doi": "10.1080/23328940.2019.1632145",
+    "url": "https://doi.org/10.1080/23328940.2019.1632145",
+    "authors": [
+      "Baker, L. B."
+    ],
+    "title": "Physiology of sweat gland function: The roles of sweating and sweat composition in human health",
+    "journal": "Temperature",
+    "volume": "6",
+    "page": "211-259",
+    "year": 2019
+  },
+  {
+    "doi": "10.1039/c3cs60235d",
+    "url": "https://doi.org/10.1039/c3cs60235d",
+    "authors": [
+      "Irimia-Vladu, M."
+    ],
+    "title": "“Green” electronics: biodegradable and biocompatible materials and devices for sustainable future",
+    "journal": "Chem. Soc. Rev.",
+    "volume": "43",
+    "page": "588-610",
+    "year": 2014
+  },
+  {
+    "doi": "10.1002/adfm.200601239",
+    "url": "https://doi.org/10.1002/adfm.200601239",
+    "authors": [
+      "Bernards, D. A.",
+      "Malliaras, G. G."
+    ],
+    "title": "Steady‐State and Transient Behavior of Organic Electrochemical Transistors",
+    "journal": "Adv Funct Materials",
+    "volume": "17",
+    "page": "3538-3544",
+    "year": 2007
+  },
+  {
+    "doi": "10.1002/adma.202007829",
+    "url": "https://doi.org/10.1002/adma.202007829",
+    "authors": [
+      "Wu, S.",
+      "Hua, M.",
+      "Alsaid, Y.",
+      "Du, Y.",
+      "Ma, Y.",
+      "Zhao, Y.",
+      "Lo, C.",
+      "Wang, C.",
+      "Wu, D.",
+      "Yao, B.",
+      "Strzalka, J.",
+      "Zhou, H.",
+      "Zhu, X.",
+      "He, X."
+    ],
+    "title": "Poly(vinyl alcohol) Hydrogels with Broad‐Range Tunable Mechanical Properties via the Hofmeister Effect",
+    "journal": "Advanced Materials",
+    "volume": "33",
+    "page": "2007829",
+    "year": 2021
+  },
+  {
+    "doi": "10.1021/acssuschemeng.0c06258",
+    "url": "https://doi.org/10.1021/acssuschemeng.0c06258",
+    "authors": [
+      "Wang, Y.",
+      "Huang, H.",
+      "Wu, J.",
+      "Han, L.",
+      "Yang, Z.",
+      "Jiang, Z.",
+      "Wang, R.",
+      "Huang, Z.",
+      "Xu, M."
+    ],
+    "title": "Ultrafast Self-Healing, Reusable, and Conductive Polysaccharide-Based Hydrogels for Sensitive Ionic Sensors",
+    "journal": "ACS Sustainable Chem. Eng.",
+    "volume": "8",
+    "page": "18506-18518",
+    "year": 2020
+  },
+  {
+    "doi": "10.1039/D2NR06731E",
+    "url": "https://doi.org/10.1039/D2NR06731E",
+    "authors": [
+      "Kim, C. H.",
+      "Azimi, M.",
+      "Fan, J.",
+      "Nagarajan, H.",
+      "Wang, M.",
+      "Cicoira, F."
+    ],
+    "title": "All-printed and stretchable organic electrochemical transistors using a hydrogel electrolyte",
+    "journal": "Nanoscale",
+    "volume": "15",
+    "page": "3263-3272",
+    "year": 2023
+  },
+  {
+    "doi": "10.1002/adfm.202511675",
+    "url": "https://doi.org/10.1002/adfm.202511675",
+    "authors": [
+      "Bortolotti, C.",
+      "Ottomaniello, A.",
+      "Parlanti, P.",
+      "Mattoli, V.",
+      "Natali, D.",
+      "Aliverti, A.",
+      "Kyndiah, A.",
+      "Caironi, M."
+    ],
+    "title": "Sensing of Chloride Ions in Sweat by Means of Printed Extended‐Gate Organic Electrochemical Transistors",
+    "journal": "Adv Funct Materials",
+    "volume": "36",
+    "page": "e11675",
+    "year": 2026
+  }
+]

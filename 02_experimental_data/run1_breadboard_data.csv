@@ -1,0 +1,4 @@
+NaCl_Conc_mM,LED_Brightness,V_R_mV,V_gel_V,R_ref_Ohm,Current_I_mA,Calc_R_gel_kOhm,Texture,Formulation
+10,Dim,50.8,2.45,220,0.231,10.61,Soft,PVA 9 wt/v% + Soluble Starch 2.5 wt/v% + Sodium Borate Decahydrate 1 wt/v%
+50,Moderate,53.6,2.44,220,0.244,10.01,Bit firm,PVA 9 wt/v% + Soluble Starch 2.5 wt/v% + Sodium Borate Decahydrate 1 wt/v%
+100,Brightest,69.1,2.42,220,0.314,7.71,Most firm,PVA 9 wt/v% + Soluble Starch 2.5 wt/v% + Sodium Borate Decahydrate 1 wt/v%
